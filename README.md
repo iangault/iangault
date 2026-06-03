@@ -1,12 +1,16 @@
 # Ian Gault
 
-Applied Data Scientist | Environmental Science • Toxicology • Machine Learning
+Applied Data Scientist | Environmental Chemistry • Toxicology • Machine Learning • Data Infrastructure
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gaultian)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iggault@gmail.com)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=github&logoColor=white)](https://iangault.github.io)
+
+## About Me 🚶🏻‍♂️
 
 ![UBC](https://img.shields.io/badge/UBC-Master%20of%20Data%20Science-002145?style=for-the-badge)
 ![UAlberta](https://img.shields.io/badge/U%20of%20A-MSc%20Analytical%20%26%20Environmental%20Toxicology-007C41?style=for-the-badge)
-![RPBio](https://img.shields.io/badge/RPBio-Registered%20Professional%20Biologist-2E8B57?style=for-the-badge)
-
-## About Me 🚶🏻‍♂️
+![RPBio](https://img.shields.io/badge/RPBio-Registered%20Professional%20Biologist-D4500A?style=for-the-badge)
 
 I’m an Applied Data Scientist with a background in environmental science, toxicology, and health risk assessment, currently completing my Master of Data Science at the University of British Columbia (June 2026).
 
