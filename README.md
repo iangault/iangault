@@ -6,7 +6,7 @@ Applied Data Scientist | Environmental Science • Toxicology • Machine Learni
 ![UAlberta](https://img.shields.io/badge/U%20of%20A-MSc%20Analytical%20%26%20Environmental%20Toxicology-007C41?style=for-the-badge)
 ![RPBio](https://img.shields.io/badge/RPBio-Registered%20Professional%20Biologist-2E8B57?style=for-the-badge)
 
-## About Me
+## About Me 🚶🏻‍♂️
 
 I’m an Applied Data Scientist with a background in environmental science, toxicology, and health risk assessment, currently completing my Master of Data Science at the University of British Columbia (June 2026).
 
